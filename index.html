@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>GD Quest Space Game</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #000 url("https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?fit=crop&w=1920&q=80") no-repeat center center fixed;
+            background-size: cover;
+            font-family: Arial, sans-serif;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            min-height: 100vh;
+        }
+
+        h1 {
+            margin-top: 40px;
+            margin-bottom: 20px;
+            font-size: 2.2rem;
+            text-shadow: 0 0 12px #6ff;
+            letter-spacing: 1px;
+        }
+
+        #game-container {
+            padding: 12px;
+            border-radius: 12px;
+            background: rgba(0, 0, 0, 0.4);
+            box-shadow:
+                0 0 20px rgba(0, 255, 255, 0.4),
+                0 0 40px rgba(0, 255, 255, 0.2);
+            border: 2px solid rgba(0, 255, 255, 0.4);
+            backdrop-filter: blur(2px);
+            display: inline-block;
+        }
+
+        canvas {
+            display: block;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>GD Quest Space Game</h1>
+
+    <div id="game-container">
+        <canvas id="canvas"></canvas>
+    </div>
+
+    <script src="index.js"></script>
+    <script>
+        var engine = new Engine({"args":[],"canvasResizePolicy":1,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":1833384,"index.wasm":38034280},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4});
+        engine.startGame();
+    </script>
+</body>
+</html>
+
